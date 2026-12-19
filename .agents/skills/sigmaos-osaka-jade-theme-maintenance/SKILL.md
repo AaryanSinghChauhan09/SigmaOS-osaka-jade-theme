@@ -1,6 +1,6 @@
 ---
 name: sigmaos-osaka-jade-theme-maintenance
-description: Maintain SigmaOS-osaka-jade-theme (sigmaos): Maintain SigmaOS-osaka-jade-theme implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-osaka-jade-theme (sigmaos): Maintain SigmaOS-osaka-jade-theme implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-osaka-jade-theme Maintenance & Parity Skill
