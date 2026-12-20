@@ -1,5 +1,6 @@
 [component]
 name = "osaka-jade-theme"
+description = "> Forked from AaryanSinghChauhan09/SigmaOS-osaka-jade-theme (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-osaka-jade-theme"
 kind = "component"
 license = "GPL-3.0-or-later"
