@@ -1,7 +1,5 @@
 # SigmaOS osaka-jade-theme
 
-> Forked from AaryanSinghChauhan09/SigmaOS-osaka-jade-theme (MIT). See `SIGMAOS_FORK.md`.
-
 A dark jade theme: deep green-black surfaces, a sage-green accent, warm parchment text, and sage folder icons. Osaka Jade shipped with SigmaOS until it was replaced by [Jade Horse](https://github.com/dhh/sigmaos-jade-horse-theme), and lives on here.
 
 ![Osaka Jade theme preview](preview.png)

@@ -1,7 +1,5 @@
 # SigmaOS-osaka-jade-theme
 
-> Forked from AaryanSinghChauhan09/SigmaOS-osaka-jade-theme (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-osaka-jade-theme` is a SigmaOS component repository. It follows the fleet-wide

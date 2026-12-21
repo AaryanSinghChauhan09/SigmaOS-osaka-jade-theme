@@ -1,6 +1,6 @@
 [component]
 name = "osaka-jade-theme"
-description = "SigmaOS component (fork of omacom upstream)"
+description = "Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text"
 id = "sigmaos-osaka-jade-theme"
 kind = "component"
 license = "GPL-3.0-or-later"
