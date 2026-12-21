@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-osaka-jade-theme
-- **Description:** SigmaOS component (fork of omacom upstream)
+- **Description:** Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text
 - **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 

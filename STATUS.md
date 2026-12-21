@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -osaka-jade-theme component
+- **Description:** Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `osaka-jade-theme` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
