@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-osaka-jade-theme` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-osaka-jade-theme` — Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
