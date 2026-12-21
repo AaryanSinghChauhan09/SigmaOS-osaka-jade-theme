@@ -1,6 +1,6 @@
 # SigmaOS-osaka-jade-theme Component Wiki
 
-SigmaOS SigmaOS-osaka-jade-theme component
+Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text
 
 ## Overview
 
