@@ -6,7 +6,7 @@ Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sa
 
 SigmaOS-osaka-jade-theme is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-osaka-jade-theme`
 
 **Depends on:** (none)
 
