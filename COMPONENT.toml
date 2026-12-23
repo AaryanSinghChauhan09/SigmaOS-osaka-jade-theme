@@ -15,4 +15,4 @@ provides = ["sigmaos-osaka-jade-theme"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
