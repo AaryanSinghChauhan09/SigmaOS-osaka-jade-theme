@@ -3,6 +3,7 @@ name = "SigmaOS-osaka-jade-theme"
 description = "Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text"
 id = "sigmaos-osaka-jade-theme"
 kind = "component"
+language = "shell"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
@@ -16,3 +17,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present"
