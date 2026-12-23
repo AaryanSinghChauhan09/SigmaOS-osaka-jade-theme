@@ -41,7 +41,7 @@ Osaka Jade was created by [Justin Lowry](https://github.com/Justikun), whose ori
 
 ## License
 
-MIT
+GPL-3.0-or-later
 ## Documentation
 
 Wiki documentation is available in the SigmaOS Wiki Staging repository:
